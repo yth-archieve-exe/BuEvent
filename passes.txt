@@ -1,0 +1,47 @@
+Welcome to Bennett University Event Pass Generator
+
+1. Generate Event Pass
+2. View Statistics
+3. Exit
+Enter your choice: 1
+
+--- Bennett University Event Pass ---
+Enter your name: Yatharth Raj
+Enter your course: Btech CSE
+Enter year (1-4): 1
+Enter enrollment number: S26cseu2037
+Pass saved in passes.txt
+
+-------------------------------
+ BENNETT UNIVERSITY EVENT PASS
+-------------------------------
+Ticket ID : TICKET-0001
+Name      : YATHARTH RAJ
+Course    : BTECH CSE
+Enrollment: S26CSEU2037
+Year      : 1
+Date      : 29-11-2026 13:53:00
+-------------------------------
+ VALID ID REQUIRED FOR ENTRY
+-------------------------------
+Tickets remaining: 999
+
+1. Generate Event Pass
+2. View Statistics
+3. Exit
+Enter your choice: 2
+
+--- Event Statistics ---
+Total issued : 1
+Remaining : 999
+Total capacity: 1000
+Used capacity : 0.1 %
+
+1. Generate Event Pass
+2. View Statistics
+3. Exit
+Enter your choice: 3
+Thank you for using the Event Pass Generator!
+Ready
+
+Terminal
